@@ -13,13 +13,15 @@ const CAREER = [
     role: "책임 · 팀원",
     start: "2023-10-23",
     end: null,
-    summary: "개발실 지원 툴과 사내 공용 서비스(게이트웨이, 인증, 봇) 개발",
-    tags: ["Java", "Spring Boot", "Vue.js", "MySQL", "Jenkins", "API Gateway", "Electron", "Docker"],
-    periods: [
+    summary: "사내 AI 업무 환경(LLM · MCP · 에이전트) 구축과 개발실 지원 툴, 사내 공용 서비스(게이트웨이, 인증, 봇) 개발",
+    tags: ["Java", "Spring Boot", "Vue.js", "MySQL", "Ollama", "n8n", "MCP", "Elasticsearch", "Electron", "Jenkins", "API Gateway", "Docker"],    periods: [
       {
         start: "2023-10",
         end: null,
         items: [
+          "**AI** 사내 LLM 환경(Ollama) 구축, n8n 워크플로 연동 및 사내 시스템 MCP 서버 개발",
+          "**AI** 업무 통합 알림 에이전트(Windows 앱) 개발 — Jira · Slack AI 요약, 일일 AI 브리핑, 회의 · 지연 업무 · 빌드 · CDN 배포 알림",
+          "Elasticsearch 기반 로컬라이제이션 오번역 탐색 툴 개발",
           "게임 데이터 버전 관리 및 Diff 툴 개발",
           "오토 테스트 빌드 · 모니터링 · 통계 툴 개발",
           "업무 현황 대시보드 개발",
@@ -196,6 +198,50 @@ const CAREER = [
 ];
 
 const PROJECTS = [
+  {
+    id: "ai-mcp",
+    title: "사내 LLM · MCP 기반 AI 업무 환경",
+    company: "스마일게이트알피지",
+    start: null,
+    end: null,
+    internal: true,
+    desc: "사내망에 **Ollama** 기반 LLM 환경을 구축하고, **n8n** 워크플로와 연동해 업무 자동화에 활용. 사내 시스템을 AI가 직접 조회 · 활용할 수 있도록 **MCP 서버**를 개발.",
+    work: ["Ollama 기반 사내 LLM 환경 구축", "n8n 워크플로 연동 및 자동화 구성", "사내 시스템 연동 MCP 서버 개발"],
+    tags: ["Ollama", "n8n", "MCP", "LLM"],
+    images: ["img/internal/ai-mcp.svg"],
+  },
+  {
+    id: "ai-agent",
+    title: "업무 통합 알림 에이전트",
+    company: "스마일게이트알피지",
+    start: null,
+    end: null,
+    internal: true,
+    desc: "흩어진 업무 알림을 한곳에 모으고 **AI 요약 · 브리핑**을 제공하는 Windows 데스크톱 에이전트. Jira · Slack 내용을 AI로 요약하고, 하루 업무를 정리한 **일일 AI 브리핑**과 각종 업무 이벤트 알림을 제공.",
+    work: [
+      "Jira · Slack AI 요약",
+      "일일 AI 브리핑",
+      "회의 알림",
+      "지연 업무 알림",
+      "빌드 결과 알림",
+      "CDN 배포 알림",
+      "Windows 데스크톱 앱 개발",
+    ],
+    tags: ["LLM", "Jira", "Slack", "Windows"],
+    images: ["img/internal/ai-agent.svg"],
+  },
+  {
+    id: "l10n",
+    title: "로컬라이제이션 오번역 탐색 툴",
+    company: "스마일게이트알피지",
+    start: null,
+    end: null,
+    internal: true,
+    desc: "게임의 다국어 번역 텍스트를 **Elasticsearch**로 색인해 **오번역 의심 항목을 탐색**하는 툴.",
+    work: ["다국어 번역 텍스트 Elasticsearch 색인", "오번역 의심 항목 탐색"],
+    tags: ["Elasticsearch"],
+    images: ["img/internal/l10n.svg"],
+  },
   {
     id: "sgr-tools",
     title: "개발실 지원 내부 툴",

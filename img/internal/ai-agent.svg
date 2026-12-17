@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <rect width="640" height="360" rx="14" fill="#eef2f7"/>
+  <!-- desktop app window -->
+  <rect x="24" y="22" width="352" height="316" rx="10" fill="#fff" stroke="#d5dce6"/>
+  <rect x="24" y="22" width="352" height="30" rx="10" fill="#26344a"/>
+  <rect x="24" y="42" width="352" height="10" fill="#26344a"/>
+  <text x="40" y="41" font-size="11" font-weight="700" fill="#fff">업무 알림 에이전트</text>
+  <g fill="#b9c4d4"><rect x="330" y="35" width="9" height="2"/><rect x="346" y="31" width="9" height="9" fill="none" stroke="#b9c4d4"/><path d="M362 31l8 8M370 31l-8 8" stroke="#b9c4d4"/></g>
+  <!-- briefing -->
+  <rect x="40" y="66" width="320" height="118" rx="9" fill="#f2f6fe" stroke="#d6e3fa"/>
+  <rect x="52" y="78" width="54" height="18" rx="9" fill="#3d7be0"/><text x="79" y="90.5" font-size="9" fill="#fff" text-anchor="middle" font-weight="700">AI 브리핑</text>
+  <text x="114" y="91" font-size="10.5" font-weight="700" fill="#26344a">오늘의 업무 요약</text>
+  <g font-size="9.5" fill="#55627a">
+    <circle cx="58" cy="114" r="2.5" fill="#7a869b"/><text x="66" y="117">진행 중 이슈 6건 · 오늘 마감 2건</text>
+    <circle cx="58" cy="133" r="2.5" fill="#7a869b"/><text x="66" y="136">어제 Slack 논의: 패치 일정 목요일로 확정</text>
+    <circle cx="58" cy="152" r="2.5" fill="#7a869b"/><text x="66" y="155">14:00 주간 회의 · 16:30 빌드 리뷰</text>
+    <circle cx="58" cy="171" r="2.5" fill="#7a869b"/><text x="66" y="174">지연 이슈 1건 — 담당자 확인 필요</text>
+  </g>
+  <!-- summaries -->
+  <text x="40" y="208" font-size="10" font-weight="700" fill="#7a869b">AI 요약</text>
+  <rect x="40" y="216" width="320" height="50" rx="8" fill="#f7f9fc" stroke="#e1e6ee"/>
+  <rect x="50" y="226" width="34" height="16" rx="4" fill="#2684ff"/><text x="67" y="237.5" font-size="8.5" fill="#fff" text-anchor="middle">Jira</text>
+  <text x="92" y="238" font-size="10" font-weight="700" fill="#26344a">PRJ-2841 댓글 12개 요약</text>
+  <text x="92" y="255" font-size="9" fill="#7a869b">원인: 리소스 누락 · 조치: 재빌드 후 QA 확인 예정</text>
+  <rect x="40" y="272" width="320" height="50" rx="8" fill="#f7f9fc" stroke="#e1e6ee"/>
+  <rect x="50" y="282" width="34" height="16" rx="4" fill="#611f69"/><text x="67" y="293.5" font-size="8.5" fill="#fff" text-anchor="middle">Slack</text>
+  <text x="92" y="294" font-size="10" font-weight="700" fill="#26344a">#dev-build 스레드 요약</text>
+  <text x="92" y="311" font-size="9" fill="#7a869b">배포 순서 변경 합의 · 담당자 지정 완료</text>
+
+  <!-- toast notifications -->
+  <text x="400" y="44" font-size="10" font-weight="700" fill="#7a869b">업무 알림</text>
+  <g font-size="10">
+    <rect x="400" y="54" width="216" height="46" rx="9" fill="#fff" stroke="#e1e6ee"/>
+    <circle cx="420" cy="77" r="9" fill="#e8f0fd"/><text x="420" y="81" font-size="10" text-anchor="middle" fill="#3d7be0">⏰</text>
+    <text x="436" y="73" font-weight="700" fill="#26344a">회의 10분 전</text><text x="436" y="89" font-size="9" fill="#7a869b">주간 회의 · 3층 회의실</text>
+
+    <rect x="400" y="108" width="216" height="46" rx="9" fill="#fff" stroke="#e1e6ee"/>
+    <circle cx="420" cy="131" r="9" fill="#fdecea"/><text x="420" y="135" font-size="10" text-anchor="middle" fill="#e2695f">!</text>
+    <text x="436" y="127" font-weight="700" fill="#26344a">지연 업무 2건</text><text x="436" y="143" font-size="9" fill="#7a869b">마감일이 지난 이슈가 있습니다</text>
+
+    <rect x="400" y="162" width="216" height="46" rx="9" fill="#fff" stroke="#e1e6ee"/>
+    <circle cx="420" cy="185" r="9" fill="#e7f6ee"/><text x="420" y="189" font-size="10" text-anchor="middle" fill="#4cb88a">✓</text>
+    <text x="436" y="181" font-weight="700" fill="#26344a">빌드 성공</text><text x="436" y="197" font-size="9" fill="#7a869b">release · Android #1284</text>
+
+    <rect x="400" y="216" width="216" height="46" rx="9" fill="#fff" stroke="#e1e6ee"/>
+    <circle cx="420" cy="239" r="9" fill="#e7f6ee"/><text x="420" y="243" font-size="10" text-anchor="middle" fill="#4cb88a">↑</text>
+    <text x="436" y="235" font-weight="700" fill="#26344a">CDN 배포 완료</text><text x="436" y="251" font-size="9" fill="#7a869b">패치 리소스 v1.8.2</text>
+
+    <rect x="400" y="270" width="216" height="46" rx="9" fill="#fff" stroke="#e1e6ee"/>
+    <circle cx="420" cy="293" r="9" fill="#f3ecfa"/><text x="420" y="297" font-size="10" text-anchor="middle" fill="#7d4bb3">✦</text>
+    <text x="436" y="289" font-weight="700" fill="#26344a">새 멘션 요약</text><text x="436" y="305" font-size="9" fill="#7a869b">Slack 3건 · Jira 2건</text>
+  </g>
+</svg>

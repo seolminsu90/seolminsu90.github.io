@@ -197,7 +197,7 @@ function renderProjects(list, hideImages) {
             <h2>${esc(p.title)}</h2>
             <div class="project-meta">
               <span>${esc(p.company)}</span>
-              <span>${fmtYm(p.start)} – ${fmtYm(p.end)}</span>
+              <span>${p.start ? `${fmtYm(p.start)} – ${fmtYm(p.end)}` : "재직 중"}</span>
             </div>
           </header>
           <p class="desc">${rich(p.desc)}</p>
