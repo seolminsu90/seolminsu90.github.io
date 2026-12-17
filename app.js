@@ -189,7 +189,7 @@ function renderProjects(list, hideImages) {
               ${p.images.map((src) => `<img src="${src}" alt="" loading="eager" />`).join("")}
               <span class="shot-fill"></span>
             </div>
-            ${p.internal ? `<figcaption>사내 서비스로 실제 화면을 공개할 수 없어, 구성을 표현한 예시 이미지로 대체했습니다.</figcaption>` : ""}
+            ${p.internal ? `<figcaption>사내 서비스로 실제 화면을 공개할 수 없어, 구성을 표현한 AI 예시 이미지로 대체했습니다.</figcaption>` : ""}
           </figure>`;
       return `
         <article class="project">
