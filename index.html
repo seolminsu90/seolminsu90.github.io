@@ -1,98 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ko">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>주요 경력 소개</title>
-    <link rel="stylesheet" href="./style.css" />
-    <link rel="stylesheet" href="./graph.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>경력기술서 · 포트폴리오</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
-
 <body>
-    <div class="hidden-command">
-        <p class="management-mode">관리모드</p>
-    </div>
-    <div class="page-wrap">
-        <div class="page" id="ms-exp">
+  <aside id="editor" class="editor no-print" hidden></aside>
 
-            <p class="title">개발 경험 소개</p>
-            <p class="introduce">
-                개발 경력 초기에는 주로 SNS나 웹툰 서비스 등 일반적인 웹 개발과, 앱 서비스 백엔드API 그리고 관리자 운영 페이지 등을 개발하였고 PG사 연동을 통해 PC결제를 연동한 경험도
-                있습니다. 그리고 몇 년의 경험을 거쳐 낚시/색칠/퍼즐과 같은 캐쥬얼 게임의 백엔드 API 개발 및 인앱결제, 인증, 푸시 서비스 및 운영툴 개발, 이벤트 페이지 개발 같은 게임 공통
-                플랫폼 업무도 맡았습니다.
-                작은 회사였던 만큼 웹 개발 및 서버 개발과 DB 설계, AWS 운용 등 여러가지 파트의 업무를 다방면으로 경험했던 장점이 있었습니다.
-                <br><br>
-                그 다음 회사에서는 커뮤니티 운영자들의 커뮤니티 대응 업무를 지원하기 위한 통합 운영 지원 툴을 개발하였습니다. 이 프로젝트에선 여러 커뮤니티 사이트의 게시글을 수집하기 위한
-                Selenium 기반의 크롤러, 커뮤니티 이슈 처리 및 동향을 관리할 수 있는 이슈 관리 파트를 맡아 개발 하였습니다. 그리고 오래되었던 게임 커뮤니티 사이트를 리뉴얼 하는 업무를 맡아, 메인 페이지 신규 개발, 통합검색 기능 추가 등의 업무를 담당 했습니다.
-                <br><br>
-                그 후에는 게임 플랫폼 개발 부서에서 게임 운영툴, 게임 QA지원 툴, 게임 이벤트 관리 툴,인앱 결제 검증 모듈, 게임 로그 수집기, 게임 데이터를 관리하는 데이터 관리 툴, 크래시
-                리포트를 조회하고 이슈 정리하는 툴, 공용 슬랙 알림 서비스, 게임 번역 관리 툴 등, 여러가지 게임에 공통으로 사용하는 기능들을 개발하였고, 대외 서비스로는 그랑사가 포럼이라는 게임 커뮤니티를 개발하기도 했습니다. 
-                다수의 서비스를 효율적으로 관리하기위해 Spring cloud 환경 기반으로 마이크로 서비스를 지향하는 방식으로 개발 되었고, DB까지 나뉘어진 MSA 환경은 아니었지만 큰 기능 단위로 쪼개어져 유연한 운영이 가능한 구조로
-                개발하였고, 게임 서버(나혼자만레벨업) 개발 업무를 지원하기도 했었습니다.
-                <br><br>
-                마지막으로 현재 회사에서는 빌드 관리 파트로써, 내부 빌드 시스템과 업무 효율 향상을 위한 시스템을 개발하고 있으며, 사내 테스트용 다운로드 센터, 성능&테스트 지표 툴, 업무 현황 통계 및 관리 툴, 테스트 디바이스 관리 툴 등 
-                다양한 업무/빌드 효율화 툴을 개발하고 있습니다.
-            </p>
-            <p class="title">개인 깃허브 및 메모 블로그</p>
-            <p class="introduce">
-                <a href="https://github.com/seolminsu90">https://github.com/seolminsu90</a> (개인 저장소)<br>
-                <a href="https://msseol.github.io">https://msseol.github.io</a> (개인 블로그)<br>
-                <a href="https://seolminsu90.github.io/">https://seolminsu90.github.io/</a> (전체 소개)<br>
-            </p>
-        </div>
+  <main class="doc">
+    <section id="career" class="sec">
+      <h1 class="sec-title">경력기술서</h1>
+      <div id="timeline" class="timeline"></div>
+      <div id="career-list"></div>
+    </section>
 
-        <div class="page" id="ms-career">
-            <div class="x-button parent-x-button">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="18" y1="6" x2="6" y2="18" />
-                    <line x1="6" y1="6" x2="18" y2="18" />
-                </svg>
-            </div>
-            <div class="section-career">
-                <p class="title">경력 사항</p>
-            </div>
-            <div>
-                <div class="x-button parent-x-button">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18" />
-                        <line x1="6" y1="6" x2="18" y2="18" />
-                    </svg>
-                </div>
-                <div class="graph" id="graph"></div>
-            </div>
-        </div>
+    <section id="portfolio" class="sec">
+      <h1 class="sec-title">포트폴리오</h1>
+      <div id="project-list"></div>
+    </section>
+  </main>
 
-        <div class="page" id="ms-portpolio">
-            <div class="x-button parent-x-button">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="18" y1="6" x2="6" y2="18" />
-                    <line x1="6" y1="6" x2="18" y2="18" />
-                </svg>
-            </div>
-            <p class="title">주요 수행 프로젝트</p>
-            <div class="portpolio-top-wrap"></div>
-        </div>
-
-
-        <div class="page" id="ms-career-text">
-            <div class="x-button parent-x-button">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="18" y1="6" x2="6" y2="18" />
-                    <line x1="6" y1="6" x2="18" y2="18" />
-                </svg>
-            </div>
-            <p class="title">기간 별 상세 경력사항</p>
-            <div class="career-periods"></div>
-        </div>
-
-    </div>
-    <script src="data.js"></script>
-    <script src="script.js"></script>
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
 </body>
-
 </html>

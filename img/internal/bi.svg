@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <rect width="640" height="360" rx="14" fill="#eef2f7"/>
+  <rect x="24" y="22" width="592" height="316" rx="10" fill="#fff" stroke="#d5dce6"/>
+  <rect x="24" y="22" width="592" height="30" rx="10" fill="#f4f6f9"/>
+  <rect x="24" y="42" width="592" height="10" fill="#f4f6f9"/>
+  <circle cx="42" cy="37" r="4.5" fill="#f2a5a0"/><circle cx="56" cy="37" r="4.5" fill="#f3d08a"/><circle cx="70" cy="37" r="4.5" fill="#a8d5a2"/>
+  <rect x="160" y="30" width="320" height="14" rx="7" fill="#e6eaf0"/>
+  <text x="44" y="80" font-size="14" font-weight="700" fill="#26344a">게임 지표 대시보드</text>
+  <g font-size="9.5" fill="#55627a">
+    <rect x="452" y="66" width="68" height="20" rx="5" fill="#f4f6f9" stroke="#e1e6ee"/><text x="486" y="80" text-anchor="middle">최근 30일</text>
+    <rect x="526" y="66" width="70" height="20" rx="5" fill="#3d7be0"/><text x="561" y="80" fill="#fff" text-anchor="middle">+ 위젯 추가</text>
+  </g>
+  <!-- KPI tiles -->
+  <g>
+    <rect x="44" y="96" width="130" height="58" rx="8" fill="#f7f9fc" stroke="#e1e6ee"/>
+    <text x="56" y="114" font-size="9.5" fill="#7a869b">DAU</text><text x="56" y="140" font-size="18" font-weight="700" fill="#26344a">128,430</text>
+    <rect x="186" y="96" width="130" height="58" rx="8" fill="#f7f9fc" stroke="#e1e6ee"/>
+    <text x="198" y="114" font-size="9.5" fill="#7a869b">매출</text><text x="198" y="140" font-size="18" font-weight="700" fill="#26344a">₩ 3.2억</text>
+    <rect x="328" y="96" width="130" height="58" rx="8" fill="#f7f9fc" stroke="#e1e6ee"/>
+    <text x="340" y="114" font-size="9.5" fill="#7a869b">ARPPU</text><text x="340" y="140" font-size="18" font-weight="700" fill="#26344a">₩ 41,200</text>
+    <rect x="470" y="96" width="126" height="58" rx="8" fill="#f7f9fc" stroke="#e1e6ee"/>
+    <text x="482" y="114" font-size="9.5" fill="#7a869b">리텐션 D7</text><text x="482" y="140" font-size="18" font-weight="700" fill="#26344a">38.6%</text>
+  </g>
+  <!-- line chart -->
+  <rect x="44" y="166" width="330" height="156" rx="8" fill="#fff" stroke="#e1e6ee"/>
+  <text x="56" y="184" font-size="10" font-weight="700" fill="#26344a">접속자 추이</text>
+  <g stroke="#eef1f5"><line x1="60" y1="210" x2="360" y2="210"/><line x1="60" y1="240" x2="360" y2="240"/><line x1="60" y1="270" x2="360" y2="270"/><line x1="60" y1="300" x2="360" y2="300"/></g>
+  <polyline fill="none" stroke="#3d7be0" stroke-width="2.5" stroke-linejoin="round" points="60,280 90,268 120,272 150,250 180,256 210,232 240,238 270,218 300,224 330,204 360,198"/>
+  <polyline fill="none" stroke="#f09a5b" stroke-width="2" stroke-dasharray="4 3" points="60,292 90,288 120,284 150,282 180,276 210,270 240,272 270,262 300,258 330,254 360,250"/>
+  <!-- bar chart -->
+  <rect x="386" y="166" width="210" height="76" rx="8" fill="#fff" stroke="#e1e6ee"/>
+  <text x="398" y="184" font-size="10" font-weight="700" fill="#26344a">상품별 매출</text>
+  <g fill="#6c8ef5"><rect x="404" y="214" width="16" height="20"/><rect x="430" y="204" width="16" height="30"/><rect x="456" y="196" width="16" height="38"/><rect x="482" y="208" width="16" height="26"/><rect x="508" y="200" width="16" height="34"/><rect x="534" y="192" width="16" height="42"/><rect x="560" y="210" width="16" height="24"/></g>
+  <!-- donut -->
+  <rect x="386" y="250" width="210" height="72" rx="8" fill="#fff" stroke="#e1e6ee"/>
+  <text x="398" y="268" font-size="10" font-weight="700" fill="#26344a">플랫폼 비중</text>
+  <g transform="translate(440 294)" fill="none" stroke-width="10">
+    <circle r="18" stroke="#e6eaf0"/>
+    <circle r="18" stroke="#3d7be0" stroke-dasharray="70 113" transform="rotate(-90)"/>
+    <circle r="18" stroke="#4cb88a" stroke-dasharray="30 113" stroke-dashoffset="-70" transform="rotate(-90)"/>
+  </g>
+  <g font-size="9" fill="#55627a"><circle cx="482" cy="286" r="4" fill="#3d7be0"/><text x="490" y="289">Android 62%</text><circle cx="482" cy="302" r="4" fill="#4cb88a"/><text x="490" y="305">iOS 27%</text></g>
+</svg>
