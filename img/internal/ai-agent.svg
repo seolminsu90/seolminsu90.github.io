@@ -4,7 +4,7 @@
   <rect x="24" y="22" width="352" height="316" rx="10" fill="#fff" stroke="#d5dce6"/>
   <rect x="24" y="22" width="352" height="30" rx="10" fill="#26344a"/>
   <rect x="24" y="42" width="352" height="10" fill="#26344a"/>
-  <text x="40" y="41" font-size="11" font-weight="700" fill="#fff">업무 알림 에이전트</text>
+  <text x="40" y="41" font-size="11" font-weight="700" fill="#fff">업무 통합 알림</text>
   <g fill="#b9c4d4"><rect x="330" y="35" width="9" height="2"/><rect x="346" y="31" width="9" height="9" fill="none" stroke="#b9c4d4"/><path d="M362 31l8 8M370 31l-8 8" stroke="#b9c4d4"/></g>
   <!-- briefing -->
   <rect x="40" y="66" width="320" height="118" rx="9" fill="#f2f6fe" stroke="#d6e3fa"/>

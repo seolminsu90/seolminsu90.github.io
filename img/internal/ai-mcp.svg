@@ -3,8 +3,8 @@
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a97ab"/></marker>
   </defs>
-  <text x="32" y="44" font-size="15" font-weight="700" fill="#26344a">사내 AI 업무 환경 구성</text>
-  <text x="32" y="64" font-size="10.5" fill="#7a869b">사내망 LLM · 워크플로 · MCP 연동</text>
+  <text x="32" y="44" font-size="15" font-weight="700" fill="#26344a">로컬 AI 활용 서비스 구성</text>
+  <text x="32" y="64" font-size="10.5" fill="#7a869b">Ollama · n8n · MCP 연동</text>
 
   <!-- users / clients -->
   <rect x="32" y="128" width="104" height="44" rx="9" fill="#fff" stroke="#c9d2df"/>
@@ -23,7 +23,7 @@
 
   <!-- Ollama LLM -->
   <rect x="176" y="96" width="118" height="70" rx="10" fill="#26344a"/>
-  <text x="235" y="124" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">LLM</text>
+  <text x="235" y="124" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">로컬 AI</text>
   <text x="235" y="142" font-size="9.5" fill="#b9c4d4" text-anchor="middle">Ollama (사내망)</text>
   <line x1="136" y1="150" x2="172" y2="134" stroke="#8a97ab" stroke-width="1.5" marker-end="url(#a)"/>
   <line x1="235" y1="186" x2="235" y2="170" stroke="#8a97ab" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
